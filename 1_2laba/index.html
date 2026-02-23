@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="lab2-2.js"></script>
+
+    <script>
+
+        let text = `
+        Мій IP 192.168.1.1
+        Колір rgba(255, 0, 0, 0.5)
+        HEX #ABCDEF
+        Дата 2025-02-14
+        Email test@gmail.com
+        <img src="test.jpg">
+        Числа 10 25 3.5 -7
+        `;
+
+        console.log(isIPAddress("192.168.1.1"));
+        console.log(findRGBA(text));
+        console.log(findHexColor(text));
+        console.log(findTags(text, "img"));
+        console.log(findPosNum(text));
+        console.log(findDates(text));
+        console.log(findEmail(text));
+
+    </script>
+</body>
+</html>
